@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+dist/
+.vite/
+.env
+.env.local
+.env*.local
+*.tsbuildinfo
+.DS_Store
+.vercel
+.claude/
+.idea/
+.vscode/
